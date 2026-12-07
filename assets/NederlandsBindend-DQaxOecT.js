@@ -1,0 +1,1 @@
+import{i as e,o as t,r as n,t as r}from"./jsx-runtime-B1C8SmOz.js";t();var i=r();function a(){return n()?(0,i.jsx)(`p`,{children:(0,i.jsx)(`em`,{children:e(`Dit is een vertaling. Bij een verschil tussen de Nederlandse en de Engelse tekst geldt de Nederlandse tekst.`)})}):null}export{a as t};
