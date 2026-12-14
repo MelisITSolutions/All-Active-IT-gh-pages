@@ -1,0 +1,1 @@
+import{a as e}from"./jsx-runtime-_ygZkuh5.js";var t=e(`Aanmelden kan binnenkort. Wilt u als eerste op de hoogte zijn? Mail naar contact@all-active-it.com.`);export{t};
