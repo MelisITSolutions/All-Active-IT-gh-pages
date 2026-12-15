@@ -1,1 +1,0 @@
-import{o as e}from"./jsx-runtime-_ygZkuh5.js";var t=t=>new Date(t).toLocaleDateString(e(),{weekday:`short`});export{t};
