@@ -1,0 +1,1 @@
+var e=new Date(`2027-01-12T00:00:00+01:00`),t=(t=Date.now())=>t>=e.getTime(),n=`https://play.google.com/store/apps/details?id=melisitsolutions.allactiveit`,r=`https://apps.apple.com/app/id6737193643`;export{n,t as r,r as t};

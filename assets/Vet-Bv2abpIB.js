@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-DRfOqEPH.js";var t=e(),n=({children:e})=>e.split(/\*\*(.+?)\*\*/).map((e,n)=>n%2?(0,t.jsx)(`b`,{children:e},n):e);export{n as t};
