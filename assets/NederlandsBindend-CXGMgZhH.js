@@ -1,0 +1,1 @@
+import"./rolldown-runtime-XKyaHtl9.js";import{a as e,c as t,i as n,t as r}from"./jsx-runtime-C-1VBRAv.js";t();var i=r();function a(){return n()?(0,i.jsx)(`p`,{children:(0,i.jsx)(`em`,{children:e(`Dit is een vertaling. Bij een verschil tussen de Nederlandse en de Engelse tekst geldt de Nederlandse tekst.`)})}):null}export{a as t};
